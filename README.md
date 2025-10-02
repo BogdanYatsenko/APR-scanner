@@ -101,3 +101,9 @@ Use this tool **only on networks you own or have explicit permission to test**. 
 
 ## License
 MIT. See `LICENSE`.
+
+
+### 📦 About the migration
+This repository was migrated as part of my Portfolio Refresh.
+Originally developed locally; during migration I added README, .env.example, Docker/CI, and minor improvements.
+
